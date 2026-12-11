@@ -1,0 +1,301 @@
+account_id,company,industry,employees,hq_state,time_zone,office_locations,travel_share,current_tool,trigger_event,website
+A0001,Harbor Labs,Healthcare Services,814,MA,Eastern,2,0.15,Modern T&E platform,New CFO / VP Finance hired,harborlabs.example.com
+A0002,Willow Consulting,Construction & Engineering,247,CO,Mountain,1,0.33,Card-only spend tool,,willowconsulting.example.com
+A0003,Lumen Retail,Professional Services,501,NC,Eastern,1,0.36,Legacy expense suite,,lumenretail.example.com
+A0004,Vertex Networks,Software / SaaS,92,FL,Eastern,1,0.25,Spreadsheets + email approvals,,vertexnetworks.example.com
+A0005,Blue Health,Retail,515,TX,Central,1,0.07,Spreadsheets + email approvals,Raised a funding round,bluehealth.example.com
+A0006,Ironwood Logistics,Software / SaaS,727,MA,Eastern,3,0.23,Modern T&E platform,Hiring 10+ sales reps,ironwoodlogistics.example.com
+A0007,Summit Builders,Logistics,475,CO,Mountain,2,0.29,Spreadsheets + email approvals,New CFO / VP Finance hired,summitbuilders.example.com
+A0008,Maple Systems,IT Services & Consulting,546,CA,Pacific,1,0.37,Spreadsheets + email approvals,Hiring 10+ sales reps,maplesystems.example.com
+A0009,Harbor Networks,Retail,421,CO,Mountain,1,0.07,Spreadsheets + email approvals,,harbornetworks.example.com
+A0010,Vertex Media,Healthcare Services,65,NC,Eastern,1,0.14,Modern T&E platform,Raised a funding round,vertexmedia.example.com
+A0011,Atlas Engineering,Construction & Engineering,450,GA,Eastern,1,0.22,Legacy expense suite,Opened new offices,atlasengineering.example.com
+A0012,Willow Partners,Retail,54,IL,Central,3,0.1,Card-only spend tool,Announced cost-cutting program,willowpartners.example.com
+A0013,Pioneer Labs,Healthcare Services,383,MA,Eastern,1,0.07,Spreadsheets + email approvals,,pioneerlabs.example.com
+A0014,Redwood Services,IT Services & Consulting,74,FL,Eastern,1,0.48,Card-only spend tool,Opened new offices,redwoodservices.example.com
+A0015,Granite Labs,Healthcare Services,890,TX,Central,1,0.19,Card-only spend tool,Announced cost-cutting program,granitelabs.example.com
+A0016,Northstar Consulting,Construction & Engineering,321,WA,Pacific,1,0.36,Legacy expense suite,Opened new offices,northstarconsulting.example.com
+A0017,Harbor Engineering,IT Services & Consulting,73,FL,Eastern,3,0.4,Card-only spend tool,Announced cost-cutting program,harborengineering.example.com
+A0018,Lumen Labs,Healthcare Services,139,MN,Central,3,0.13,Spreadsheets + email approvals,,lumenlabs.example.com
+A0019,Blue Labs,Construction & Engineering,717,AZ,Mountain,2,0.35,Legacy expense suite,Opened new offices,bluelabs.example.com
+A0020,Vertex Media Inc,Professional Services,408,IL,Central,3,0.31,Spreadsheets + email approvals,Announced cost-cutting program,vertexmediainc.example.com
+A0021,Cedar Health,IT Services & Consulting,177,AZ,Mountain,4,0.32,Card-only spend tool,,cedarhealth.example.com
+A0022,Cedar Builders,Construction & Engineering,383,MA,Eastern,5,0.29,Spreadsheets + email approvals,Opened new offices,cedarbuilders.example.com
+A0023,Beacon Software,Logistics,126,GA,Eastern,2,0.25,Legacy expense suite,,beaconsoftware.example.com
+A0024,Summit Media,Healthcare Services,441,NY,Eastern,1,0.21,Legacy expense suite,Opened new offices,summitmedia.example.com
+A0025,Redwood Labs,IT Services & Consulting,312,CO,Mountain,1,0.34,Spreadsheets + email approvals,,redwoodlabs.example.com
+A0026,Lumen Labs Corp,IT Services & Consulting,101,WA,Pacific,1,0.41,Spreadsheets + email approvals,Announced cost-cutting program,lumenlabscorp.example.com
+A0027,Prairie Robotics,Manufacturing,241,IL,Central,3,0.09,Modern T&E platform,Opened new offices,prairierobotics.example.com
+A0028,Orion Health,IT Services & Consulting,1211,GA,Eastern,1,0.24,Legacy expense suite,Announced cost-cutting program,orionhealth.example.com
+A0029,Maple Media,Manufacturing,354,NY,Eastern,3,0.17,Modern T&E platform,New CFO / VP Finance hired,maplemedia.example.com
+A0030,Northstar Analytics,Professional Services,1277,CA,Pacific,2,0.46,Modern T&E platform,Raised a funding round,northstaranalytics.example.com
+A0031,Lumen Builders,IT Services & Consulting,557,WA,Pacific,3,0.37,Spreadsheets + email approvals,,lumenbuilders.example.com
+A0032,Summit Robotics,Construction & Engineering,425,MA,Eastern,2,0.23,Spreadsheets + email approvals,Announced cost-cutting program,summitrobotics.example.com
+A0033,Granite Engineering,Healthcare Services,145,AZ,Mountain,1,0.15,Spreadsheets + email approvals,Raised a funding round,graniteengineering.example.com
+A0034,Lumen Analytics,Manufacturing,309,NY,Eastern,4,0.16,Legacy expense suite,,lumenanalytics.example.com
+A0035,Beacon Logistics,Professional Services,148,CA,Pacific,2,0.31,Card-only spend tool,New CFO / VP Finance hired,beaconlogistics.example.com
+A0036,Lumen Labs Co,Manufacturing,386,CA,Pacific,3,0.19,Card-only spend tool,New CFO / VP Finance hired,lumenlabsco.example.com
+A0037,Granite Systems,IT Services & Consulting,1178,CA,Pacific,3,0.3,Spreadsheets + email approvals,Hiring 10+ sales reps,granitesystems.example.com
+A0038,Atlas Energy,Construction & Engineering,136,IL,Central,2,0.38,Legacy expense suite,,atlasenergy.example.com
+A0039,Silverline Energy,Software / SaaS,231,CO,Mountain,4,0.22,Spreadsheets + email approvals,,silverlineenergy.example.com
+A0040,Keystone Software,Healthcare Services,321,MA,Eastern,1,0.12,Spreadsheets + email approvals,Opened new offices,keystonesoftware.example.com
+A0041,Granite Foods,Logistics,450,MA,Eastern,2,0.27,Spreadsheets + email approvals,Hiring 10+ sales reps,granitefoods.example.com
+A0042,Blue Partners,IT Services & Consulting,1416,GA,Eastern,3,0.35,Spreadsheets + email approvals,,bluepartners.example.com
+A0043,Atlas Networks,Software / SaaS,404,CA,Pacific,1,0.23,Modern T&E platform,,atlasnetworks.example.com
+A0044,Northstar Energy,Logistics,424,MN,Central,1,0.35,Travel agency + manual expenses,New CFO / VP Finance hired,northstarenergy.example.com
+A0045,Crescent Systems,Professional Services,137,FL,Eastern,1,0.42,Card-only spend tool,,crescentsystems.example.com
+A0046,Beacon Logistics Co,Construction & Engineering,1142,NC,Eastern,5,0.32,Legacy expense suite,Announced cost-cutting program,beaconlogisticsco.example.com
+A0047,Maple Pharma,IT Services & Consulting,440,CA,Pacific,2,0.4,Card-only spend tool,Announced cost-cutting program,maplepharma.example.com
+A0048,Granite Labs Inc,Manufacturing,847,FL,Eastern,2,0.16,Card-only spend tool,Opened new offices,granitelabsinc.example.com
+A0049,Redwood Engineering,Healthcare Services,75,IL,Central,2,0.16,Spreadsheets + email approvals,,redwoodengineering.example.com
+A0050,Willow Partners Inc,Retail,71,IL,Central,1,0.05,Travel agency + manual expenses,,willowpartnersinc.example.com
+A0051,Crescent Networks,Logistics,421,AZ,Mountain,1,0.23,Card-only spend tool,Hiring 10+ sales reps,crescentnetworks.example.com
+A0052,Pioneer Builders,Retail,308,IL,Central,3,0.06,Spreadsheets + email approvals,,pioneerbuilders.example.com
+A0053,Atlas Foods,IT Services & Consulting,343,GA,Eastern,3,0.49,Travel agency + manual expenses,New CFO / VP Finance hired,atlasfoods.example.com
+A0054,Keystone Foods,Manufacturing,40,MN,Central,1,0.14,Legacy expense suite,Opened new offices,keystonefoods.example.com
+A0055,Beacon Networks,Construction & Engineering,627,CO,Mountain,1,0.3,Spreadsheets + email approvals,,beaconnetworks.example.com
+A0056,Granite Software,Manufacturing,698,WA,Pacific,2,0.17,Card-only spend tool,,granitesoftware.example.com
+A0057,Beacon Pharma,Software / SaaS,695,CA,Pacific,5,0.12,Modern T&E platform,New CFO / VP Finance hired,beaconpharma.example.com
+A0058,Harbor Builders,IT Services & Consulting,336,CA,Pacific,2,0.37,Modern T&E platform,Announced cost-cutting program,harborbuilders.example.com
+A0059,Beacon Robotics,Media & Events,315,FL,Eastern,1,0.29,Legacy expense suite,,beaconrobotics.example.com
+A0060,Pioneer Software,Construction & Engineering,87,NC,Eastern,2,0.22,Card-only spend tool,,pioneersoftware.example.com
+A0061,Lumen Services,Logistics,572,AZ,Mountain,2,0.32,Spreadsheets + email approvals,New CFO / VP Finance hired,lumenservices.example.com
+A0062,Prairie Software,Software / SaaS,114,GA,Eastern,1,0.22,Modern T&E platform,Opened new offices,prairiesoftware.example.com
+A0063,Atlas Foods Group,IT Services & Consulting,308,FL,Eastern,1,0.41,Modern T&E platform,,atlasfoodsgroup.example.com
+A0064,Willow Robotics,Retail,714,GA,Eastern,1,0.16,Legacy expense suite,,willowrobotics.example.com
+A0065,Cedar Logistics,IT Services & Consulting,417,AZ,Mountain,1,0.25,Modern T&E platform,New CFO / VP Finance hired,cedarlogistics.example.com
+A0066,Ironwood Services,Manufacturing,91,MA,Eastern,1,0.17,Spreadsheets + email approvals,,ironwoodservices.example.com
+A0067,Maple Robotics,IT Services & Consulting,851,CO,Mountain,1,0.33,Legacy expense suite,,maplerobotics.example.com
+A0068,Cedar Energy,Software / SaaS,455,MA,Eastern,2,0.15,Spreadsheets + email approvals,,cedarenergy.example.com
+A0069,Granite Systems Group,IT Services & Consulting,417,CA,Pacific,2,0.31,Spreadsheets + email approvals,Raised a funding round,granitesystemsgroup.example.com
+A0070,Lumen Partners,Software / SaaS,470,CO,Mountain,1,0.22,Spreadsheets + email approvals,,lumenpartners.example.com
+A0071,Silverline Analytics,Construction & Engineering,114,CA,Pacific,1,0.29,Card-only spend tool,New CFO / VP Finance hired,silverlineanalytics.example.com
+A0072,Harbor Retail,Retail,1059,IL,Central,7,0.02,Legacy expense suite,Raised a funding round,harborretail.example.com
+A0073,Harbor Foods,IT Services & Consulting,228,NY,Eastern,2,0.38,Spreadsheets + email approvals,,harborfoods.example.com
+A0074,Northstar Networks,Professional Services,193,TX,Central,1,0.36,Spreadsheets + email approvals,,northstarnetworks.example.com
+A0075,Maple Retail,IT Services & Consulting,173,GA,Eastern,1,0.25,Legacy expense suite,Announced cost-cutting program,mapleretail.example.com
+A0076,Willow Analytics,IT Services & Consulting,384,IL,Central,4,0.36,Card-only spend tool,,willowanalytics.example.com
+A0077,Redwood Energy,Media & Events,750,FL,Eastern,3,0.35,Spreadsheets + email approvals,,redwoodenergy.example.com
+A0078,Maple Builders,Manufacturing,183,IL,Central,1,0.07,Spreadsheets + email approvals,,maplebuilders.example.com
+A0079,Willow Partners Group,Healthcare Services,1264,WA,Pacific,5,0.15,Travel agency + manual expenses,Raised a funding round,willowpartnersgroup.example.com
+A0080,Vertex Foods,Healthcare Services,308,NY,Eastern,3,0.13,Modern T&E platform,,vertexfoods.example.com
+A0081,Granite Engineering Corp,Manufacturing,1710,NY,Eastern,3,0.2,Travel agency + manual expenses,Hiring 10+ sales reps,graniteengineeringcorp.example.com
+A0082,Summit Systems,Manufacturing,158,NY,Eastern,1,0.15,Travel agency + manual expenses,Announced cost-cutting program,summitsystems.example.com
+A0083,Lumen Networks,Construction & Engineering,883,FL,Eastern,1,0.33,Spreadsheets + email approvals,Hiring 10+ sales reps,lumennetworks.example.com
+A0084,Granite Partners,Manufacturing,799,WA,Pacific,1,0.19,Spreadsheets + email approvals,Announced cost-cutting program,granitepartners.example.com
+A0085,Pioneer Analytics,IT Services & Consulting,655,MA,Eastern,2,0.32,Spreadsheets + email approvals,New CFO / VP Finance hired,pioneeranalytics.example.com
+A0086,Prairie Energy,Healthcare Services,193,NC,Eastern,2,0.11,Card-only spend tool,Hiring 10+ sales reps,prairieenergy.example.com
+A0087,Redwood Networks,IT Services & Consulting,302,IL,Central,3,0.45,Spreadsheets + email approvals,Opened new offices,redwoodnetworks.example.com
+A0088,Northstar Consulting Group,Healthcare Services,280,AZ,Mountain,1,0.16,Spreadsheets + email approvals,,northstarconsultinggroup.example.com
+A0089,Lumen Pharma,Software / SaaS,139,CO,Mountain,1,0.24,Spreadsheets + email approvals,Raised a funding round,lumenpharma.example.com
+A0090,Beacon Services,Software / SaaS,102,CA,Pacific,1,0.16,Spreadsheets + email approvals,Raised a funding round,beaconservices.example.com
+A0091,Ironwood Health,Manufacturing,825,TX,Central,2,0.12,Card-only spend tool,Announced cost-cutting program,ironwoodhealth.example.com
+A0092,Northstar Labs,Software / SaaS,799,WA,Pacific,2,0.33,Card-only spend tool,Raised a funding round,northstarlabs.example.com
+A0093,Harbor Foods Co,Logistics,40,MN,Central,1,0.21,Card-only spend tool,Raised a funding round,harborfoodsco.example.com
+A0094,Harbor Analytics,Manufacturing,342,WA,Pacific,1,0.25,Travel agency + manual expenses,New CFO / VP Finance hired,harboranalytics.example.com
+A0095,Harbor Foods Group,Manufacturing,1874,AZ,Mountain,1,0.23,Travel agency + manual expenses,,harborfoodsgroup.example.com
+A0096,Crescent Energy,IT Services & Consulting,324,CO,Mountain,1,0.36,Legacy expense suite,New CFO / VP Finance hired,crescentenergy.example.com
+A0097,Cedar Health Inc,Manufacturing,2767,IL,Central,11,0.08,Card-only spend tool,Hiring 10+ sales reps,cedarhealthinc.example.com
+A0098,Prairie Services,Construction & Engineering,275,IL,Central,2,0.33,Modern T&E platform,Raised a funding round,prairieservices.example.com
+A0099,Maple Services,Logistics,292,WA,Pacific,2,0.28,Travel agency + manual expenses,New CFO / VP Finance hired,mapleservices.example.com
+A0100,Summit Engineering,Software / SaaS,1864,TX,Central,1,0.24,Spreadsheets + email approvals,Opened new offices,summitengineering.example.com
+A0101,Blue Retail,Software / SaaS,70,AZ,Mountain,1,0.21,Card-only spend tool,Raised a funding round,blueretail.example.com
+A0102,Cedar Pharma,Professional Services,960,NY,Eastern,2,0.28,Legacy expense suite,,cedarpharma.example.com
+A0103,Beacon Consulting,IT Services & Consulting,1876,MN,Central,4,0.36,Legacy expense suite,New CFO / VP Finance hired,beaconconsulting.example.com
+A0104,Silverline Retail,Software / SaaS,418,TX,Central,1,0.14,Legacy expense suite,,silverlineretail.example.com
+A0105,Willow Networks,IT Services & Consulting,65,FL,Eastern,1,0.31,Legacy expense suite,Hiring 10+ sales reps,willownetworks.example.com
+A0106,Keystone Pharma,Professional Services,480,FL,Eastern,2,0.36,Travel agency + manual expenses,Opened new offices,keystonepharma.example.com
+A0107,Keystone Foods Corp,Media & Events,117,AZ,Mountain,4,0.34,Card-only spend tool,,keystonefoodscorp.example.com
+A0108,Pioneer Networks,Logistics,807,AZ,Mountain,4,0.25,Spreadsheets + email approvals,Announced cost-cutting program,pioneernetworks.example.com
+A0109,Summit Foods,Construction & Engineering,231,WA,Pacific,1,0.29,Legacy expense suite,,summitfoods.example.com
+A0110,Prairie Analytics,Logistics,138,TX,Central,3,0.25,Legacy expense suite,New CFO / VP Finance hired,prairieanalytics.example.com
+A0111,Crescent Analytics,IT Services & Consulting,238,FL,Eastern,4,0.36,Spreadsheets + email approvals,,crescentanalytics.example.com
+A0112,Beacon Consulting Co,Professional Services,51,AZ,Mountain,1,0.42,Card-only spend tool,Hiring 10+ sales reps,beaconconsultingco.example.com
+A0113,Granite Services,Software / SaaS,201,NY,Eastern,1,0.13,Card-only spend tool,Hiring 10+ sales reps,graniteservices.example.com
+A0114,Pioneer Analytics Group,Manufacturing,2088,AZ,Mountain,4,0.21,Spreadsheets + email approvals,Opened new offices,pioneeranalyticsgroup.example.com
+A0115,Pioneer Pharma,Construction & Engineering,40,MN,Central,1,0.3,Spreadsheets + email approvals,Announced cost-cutting program,pioneerpharma.example.com
+A0116,Vertex Robotics,Construction & Engineering,201,CO,Mountain,3,0.44,Card-only spend tool,,vertexrobotics.example.com
+A0117,Granite Logistics,Software / SaaS,257,IL,Central,2,0.28,Travel agency + manual expenses,New CFO / VP Finance hired,granitelogistics.example.com
+A0118,Prairie Partners,Professional Services,94,AZ,Mountain,2,0.31,Spreadsheets + email approvals,,prairiepartners.example.com
+A0119,Ironwood Retail,IT Services & Consulting,225,NY,Eastern,1,0.36,Spreadsheets + email approvals,Announced cost-cutting program,ironwoodretail.example.com
+A0120,Keystone Robotics,Retail,417,MN,Central,2,0.07,Legacy expense suite,,keystonerobotics.example.com
+A0121,Blue Consulting,Manufacturing,1420,IL,Central,3,0.21,Card-only spend tool,New CFO / VP Finance hired,blueconsulting.example.com
+A0122,Granite Health,Software / SaaS,108,CO,Mountain,1,0.18,Travel agency + manual expenses,,granitehealth.example.com
+A0123,Maple Analytics,Logistics,142,FL,Eastern,1,0.37,Modern T&E platform,,mapleanalytics.example.com
+A0124,Northstar Software,IT Services & Consulting,230,GA,Eastern,1,0.34,Modern T&E platform,,northstarsoftware.example.com
+A0125,Silverline Software,Logistics,628,CO,Mountain,2,0.26,Spreadsheets + email approvals,Raised a funding round,silverlinesoftware.example.com
+A0126,Maple Partners,IT Services & Consulting,111,FL,Eastern,1,0.36,Legacy expense suite,Opened new offices,maplepartners.example.com
+A0127,Ironwood Software,Retail,118,NC,Eastern,3,0.07,Legacy expense suite,,ironwoodsoftware.example.com
+A0128,Atlas Health,Professional Services,356,MN,Central,2,0.46,Legacy expense suite,,atlashealth.example.com
+A0129,Orion Retail,Professional Services,866,NY,Eastern,7,0.37,Modern T&E platform,Opened new offices,orionretail.example.com
+A0130,Granite Networks,IT Services & Consulting,213,IL,Central,1,0.32,Spreadsheets + email approvals,New CFO / VP Finance hired,granitenetworks.example.com
+A0131,Crescent Consulting,Logistics,175,FL,Eastern,3,0.24,Travel agency + manual expenses,Announced cost-cutting program,crescentconsulting.example.com
+A0132,Ironwood Retail Group,Manufacturing,69,MA,Eastern,1,0.19,Legacy expense suite,Opened new offices,ironwoodretailgroup.example.com
+A0133,Willow Foods,Retail,192,MN,Central,1,0.16,Travel agency + manual expenses,New CFO / VP Finance hired,willowfoods.example.com
+A0134,Atlas Health Corp,Software / SaaS,167,CO,Mountain,2,0.25,Legacy expense suite,Hiring 10+ sales reps,atlashealthcorp.example.com
+A0135,Summit Logistics,IT Services & Consulting,87,NY,Eastern,1,0.4,Spreadsheets + email approvals,Opened new offices,summitlogistics.example.com
+A0136,Maple Engineering,Logistics,209,IL,Central,1,0.29,Legacy expense suite,Opened new offices,mapleengineering.example.com
+A0137,Maple Logistics,Healthcare Services,105,CO,Mountain,1,0.08,Travel agency + manual expenses,Announced cost-cutting program,maplelogistics.example.com
+A0138,Silverline Media,Construction & Engineering,102,NC,Eastern,2,0.21,Spreadsheets + email approvals,New CFO / VP Finance hired,silverlinemedia.example.com
+A0139,Willow Pharma,Logistics,415,GA,Eastern,4,0.29,Travel agency + manual expenses,,willowpharma.example.com
+A0140,Lumen Analytics Group,Manufacturing,98,GA,Eastern,4,0.3,Spreadsheets + email approvals,New CFO / VP Finance hired,lumenanalyticsgroup.example.com
+A0141,Willow Energy,Healthcare Services,423,WA,Pacific,1,0.08,Spreadsheets + email approvals,Opened new offices,willowenergy.example.com
+A0142,Willow Engineering,Software / SaaS,192,MN,Central,1,0.23,Modern T&E platform,Announced cost-cutting program,willowengineering.example.com
+A0143,Crescent Retail,IT Services & Consulting,79,GA,Eastern,2,0.35,Legacy expense suite,Raised a funding round,crescentretail.example.com
+A0144,Prairie Foods,Software / SaaS,190,GA,Eastern,1,0.23,Travel agency + manual expenses,Hiring 10+ sales reps,prairiefoods.example.com
+A0145,Prairie Health,Manufacturing,175,CA,Pacific,1,0.2,Spreadsheets + email approvals,,prairiehealth.example.com
+A0146,Pioneer Systems,Logistics,496,CO,Mountain,1,0.23,Legacy expense suite,Announced cost-cutting program,pioneersystems.example.com
+A0147,Blue Services,IT Services & Consulting,121,NY,Eastern,1,0.34,Modern T&E platform,Announced cost-cutting program,blueservices.example.com
+A0148,Silverline Foods,IT Services & Consulting,230,MN,Central,3,0.35,Spreadsheets + email approvals,Announced cost-cutting program,silverlinefoods.example.com
+A0149,Prairie Systems,Retail,119,FL,Eastern,1,0.05,Modern T&E platform,New CFO / VP Finance hired,prairiesystems.example.com
+A0150,Granite Services Co,Professional Services,604,IL,Central,4,0.46,Legacy expense suite,,graniteservicesco.example.com
+A0151,Keystone Energy,Logistics,41,GA,Eastern,1,0.18,Spreadsheets + email approvals,Announced cost-cutting program,keystoneenergy.example.com
+A0152,Northstar Media,Healthcare Services,54,IL,Central,2,0.12,Travel agency + manual expenses,,northstarmedia.example.com
+A0153,Maple Health,Professional Services,539,FL,Eastern,1,0.38,Legacy expense suite,Opened new offices,maplehealth.example.com
+A0154,Cedar Services,Construction & Engineering,533,CO,Mountain,2,0.32,Spreadsheets + email approvals,Raised a funding round,cedarservices.example.com
+A0155,Crescent Health,Construction & Engineering,347,CA,Pacific,3,0.26,Travel agency + manual expenses,Hiring 10+ sales reps,crescenthealth.example.com
+A0156,Northstar Systems,Manufacturing,112,CO,Mountain,1,0.28,Travel agency + manual expenses,Announced cost-cutting program,northstarsystems.example.com
+A0157,Willow Logistics,Software / SaaS,89,IL,Central,1,0.18,Spreadsheets + email approvals,,willowlogistics.example.com
+A0158,Crescent Builders,Logistics,487,WA,Pacific,1,0.34,Legacy expense suite,Announced cost-cutting program,crescentbuilders.example.com
+A0159,Harbor Labs Co,Retail,241,WA,Pacific,1,0.08,Modern T&E platform,New CFO / VP Finance hired,harborlabsco.example.com
+A0160,Granite Energy,Media & Events,492,MN,Central,1,0.28,Modern T&E platform,New CFO / VP Finance hired,graniteenergy.example.com
+A0161,Ironwood Logistics Co,IT Services & Consulting,316,CA,Pacific,1,0.29,Travel agency + manual expenses,,ironwoodlogisticsco.example.com
+A0162,Vertex Energy,Professional Services,91,AZ,Mountain,1,0.37,Spreadsheets + email approvals,Hiring 10+ sales reps,vertexenergy.example.com
+A0163,Lumen Partners Corp,Software / SaaS,406,FL,Eastern,1,0.13,Spreadsheets + email approvals,,lumenpartnerscorp.example.com
+A0164,Crescent Engineering,Healthcare Services,196,NY,Eastern,4,0.29,Card-only spend tool,Hiring 10+ sales reps,crescentengineering.example.com
+A0165,Lumen Retail Co,Professional Services,212,MN,Central,3,0.45,Spreadsheets + email approvals,Raised a funding round,lumenretailco.example.com
+A0166,Cedar Logistics Corp,Logistics,115,GA,Eastern,1,0.27,Card-only spend tool,,cedarlogisticscorp.example.com
+A0167,Crescent Engineering Co,Manufacturing,335,GA,Eastern,1,0.11,Legacy expense suite,Raised a funding round,crescentengineeringco.example.com
+A0168,Prairie Robotics Co,Retail,103,MA,Eastern,1,0.13,Legacy expense suite,,prairieroboticsco.example.com
+A0169,Harbor Foods Inc,Retail,142,FL,Eastern,1,0.13,Modern T&E platform,New CFO / VP Finance hired,harborfoodsinc.example.com
+A0170,Pioneer Health,IT Services & Consulting,788,FL,Eastern,2,0.37,Legacy expense suite,Announced cost-cutting program,pioneerhealth.example.com
+A0171,Orion Analytics,IT Services & Consulting,493,AZ,Mountain,4,0.28,Legacy expense suite,Hiring 10+ sales reps,orionanalytics.example.com
+A0172,Crescent Software,Professional Services,176,WA,Pacific,2,0.42,Spreadsheets + email approvals,,crescentsoftware.example.com
+A0173,Maple Networks,IT Services & Consulting,308,AZ,Mountain,2,0.32,Card-only spend tool,Announced cost-cutting program,maplenetworks.example.com
+A0174,Silverline Networks,Construction & Engineering,156,MA,Eastern,1,0.29,Legacy expense suite,Announced cost-cutting program,silverlinenetworks.example.com
+A0175,Lumen Energy,Healthcare Services,155,TX,Central,4,0.08,Spreadsheets + email approvals,,lumenenergy.example.com
+A0176,Vertex Analytics,Manufacturing,194,NY,Eastern,2,0.17,Spreadsheets + email approvals,,vertexanalytics.example.com
+A0177,Keystone Retail,Software / SaaS,331,MA,Eastern,1,0.14,Travel agency + manual expenses,,keystoneretail.example.com
+A0178,Harbor Media,Retail,174,IL,Central,2,0.17,Modern T&E platform,,harbormedia.example.com
+A0179,Cedar Software,Media & Events,92,MN,Central,3,0.3,Travel agency + manual expenses,Announced cost-cutting program,cedarsoftware.example.com
+A0180,Atlas Software,IT Services & Consulting,67,CA,Pacific,2,0.32,Legacy expense suite,,atlassoftware.example.com
+A0181,Atlas Energy Co,Manufacturing,1007,WA,Pacific,4,0.11,Card-only spend tool,,atlasenergyco.example.com
+A0182,Northstar Foods,Software / SaaS,527,NY,Eastern,1,0.26,Card-only spend tool,Raised a funding round,northstarfoods.example.com
+A0183,Cedar Systems,Construction & Engineering,101,WA,Pacific,1,0.28,Legacy expense suite,New CFO / VP Finance hired,cedarsystems.example.com
+A0184,Summit Robotics Co,Software / SaaS,956,MA,Eastern,1,0.22,Modern T&E platform,Raised a funding round,summitroboticsco.example.com
+A0185,Summit Analytics,Construction & Engineering,446,FL,Eastern,4,0.29,Travel agency + manual expenses,Opened new offices,summitanalytics.example.com
+A0186,Crescent Pharma,Logistics,374,TX,Central,5,0.24,Card-only spend tool,New CFO / VP Finance hired,crescentpharma.example.com
+A0187,Summit Systems Group,Software / SaaS,463,IL,Central,2,0.19,Spreadsheets + email approvals,Raised a funding round,summitsystemsgroup.example.com
+A0188,Summit Logistics Inc,Construction & Engineering,172,MA,Eastern,1,0.39,Spreadsheets + email approvals,,summitlogisticsinc.example.com
+A0189,Northstar Logistics,Construction & Engineering,296,MA,Eastern,1,0.27,Legacy expense suite,,northstarlogistics.example.com
+A0190,Blue Foods,Healthcare Services,113,CA,Pacific,3,0.12,Travel agency + manual expenses,Announced cost-cutting program,bluefoods.example.com
+A0191,Willow Engineering Inc,Healthcare Services,180,WA,Pacific,1,0.12,Spreadsheets + email approvals,Raised a funding round,willowengineeringinc.example.com
+A0192,Silverline Engineering,Retail,151,NY,Eastern,1,0.18,Modern T&E platform,,silverlineengineering.example.com
+A0193,Beacon Media,Healthcare Services,640,CA,Pacific,2,0.08,Travel agency + manual expenses,Announced cost-cutting program,beaconmedia.example.com
+A0194,Willow Software,Manufacturing,206,WA,Pacific,1,0.21,Spreadsheets + email approvals,,willowsoftware.example.com
+A0195,Crescent Pharma Corp,Retail,339,CA,Pacific,1,0.07,Spreadsheets + email approvals,Raised a funding round,crescentpharmacorp.example.com
+A0196,Prairie Engineering,Healthcare Services,127,WA,Pacific,1,0.2,Modern T&E platform,,prairieengineering.example.com
+A0197,Harbor Systems,Retail,285,CA,Pacific,3,0.07,Legacy expense suite,,harborsystems.example.com
+A0198,Redwood Pharma,Retail,773,AZ,Mountain,4,0.1,Spreadsheets + email approvals,,redwoodpharma.example.com
+A0199,Lumen Media,Professional Services,205,NY,Eastern,1,0.37,Travel agency + manual expenses,,lumenmedia.example.com
+A0200,Ironwood Builders,Healthcare Services,1044,MA,Eastern,2,0.17,Spreadsheets + email approvals,,ironwoodbuilders.example.com
+A0201,Pioneer Retail,Professional Services,62,IL,Central,1,0.34,Card-only spend tool,New CFO / VP Finance hired,pioneerretail.example.com
+A0202,Keystone Services,Manufacturing,723,NC,Eastern,2,0.23,Spreadsheets + email approvals,Hiring 10+ sales reps,keystoneservices.example.com
+A0203,Crescent Analytics Group,Logistics,65,AZ,Mountain,1,0.21,Spreadsheets + email approvals,Hiring 10+ sales reps,crescentanalyticsgroup.example.com
+A0204,Summit Engineering Co,Software / SaaS,184,AZ,Mountain,1,0.11,Card-only spend tool,Opened new offices,summitengineeringco.example.com
+A0205,Lumen Energy Corp,Media & Events,181,CO,Mountain,1,0.3,Modern T&E platform,Opened new offices,lumenenergycorp.example.com
+A0206,Lumen Media Inc,Manufacturing,422,WA,Pacific,2,0.17,Card-only spend tool,New CFO / VP Finance hired,lumenmediainc.example.com
+A0207,Maple Labs,Software / SaaS,128,MN,Central,1,0.12,Legacy expense suite,Opened new offices,maplelabs.example.com
+A0208,Maple Builders Inc,Manufacturing,248,GA,Eastern,2,0.16,Spreadsheets + email approvals,,maplebuildersinc.example.com
+A0209,Silverline Systems,Healthcare Services,1058,GA,Eastern,1,0.13,Spreadsheets + email approvals,Announced cost-cutting program,silverlinesystems.example.com
+A0210,Keystone Labs,Manufacturing,224,CO,Mountain,2,0.18,Travel agency + manual expenses,,keystonelabs.example.com
+A0211,Silverline Consulting,Retail,260,FL,Eastern,1,0.02,Legacy expense suite,New CFO / VP Finance hired,silverlineconsulting.example.com
+A0212,Vertex Robotics Co,Professional Services,683,MN,Central,2,0.38,Card-only spend tool,,vertexroboticsco.example.com
+A0213,Pioneer Consulting,Manufacturing,567,NC,Eastern,1,0.14,Legacy expense suite,,pioneerconsulting.example.com
+A0214,Beacon Health,Logistics,845,NY,Eastern,3,0.24,Card-only spend tool,,beaconhealth.example.com
+A0215,Harbor Builders Co,IT Services & Consulting,401,GA,Eastern,3,0.51,Card-only spend tool,,harborbuildersco.example.com
+A0216,Summit Engineering Group,Software / SaaS,371,NC,Eastern,1,0.21,Spreadsheets + email approvals,Hiring 10+ sales reps,summitengineeringgroup.example.com
+A0217,Summit Labs,Software / SaaS,234,AZ,Mountain,1,0.21,Card-only spend tool,,summitlabs.example.com
+A0218,Ironwood Networks,Construction & Engineering,187,GA,Eastern,1,0.27,Travel agency + manual expenses,,ironwoodnetworks.example.com
+A0219,Harbor Logistics,IT Services & Consulting,268,NC,Eastern,1,0.43,Spreadsheets + email approvals,,harborlogistics.example.com
+A0220,Cedar Pharma Corp,Healthcare Services,158,NY,Eastern,1,0.03,Legacy expense suite,New CFO / VP Finance hired,cedarpharmacorp.example.com
+A0221,Harbor Media Corp,IT Services & Consulting,1004,CO,Mountain,5,0.33,Travel agency + manual expenses,,harbormediacorp.example.com
+A0222,Maple Services Co,Healthcare Services,302,NY,Eastern,3,0.26,Spreadsheets + email approvals,New CFO / VP Finance hired,mapleservicesco.example.com
+A0223,Orion Systems,Healthcare Services,655,MN,Central,2,0.24,Spreadsheets + email approvals,Raised a funding round,orionsystems.example.com
+A0224,Granite Networks Group,Professional Services,713,MA,Eastern,4,0.38,Legacy expense suite,,granitenetworksgroup.example.com
+A0225,Redwood Foods,Professional Services,284,IL,Central,1,0.53,Travel agency + manual expenses,Announced cost-cutting program,redwoodfoods.example.com
+A0226,Granite Health Inc,Software / SaaS,363,GA,Eastern,1,0.03,Card-only spend tool,,granitehealthinc.example.com
+A0227,Keystone Retail Co,IT Services & Consulting,238,CA,Pacific,1,0.34,Travel agency + manual expenses,Announced cost-cutting program,keystoneretailco.example.com
+A0228,Cedar Consulting,Software / SaaS,312,MA,Eastern,1,0.24,Legacy expense suite,Opened new offices,cedarconsulting.example.com
+A0229,Crescent Labs,Logistics,656,IL,Central,1,0.29,Spreadsheets + email approvals,,crescentlabs.example.com
+A0230,Harbor Consulting,Healthcare Services,188,MA,Eastern,1,0.16,Modern T&E platform,New CFO / VP Finance hired,harborconsulting.example.com
+A0231,Cedar Consulting Group,Healthcare Services,363,NY,Eastern,1,0.17,Legacy expense suite,,cedarconsultinggroup.example.com
+A0232,Summit Builders Inc,Software / SaaS,314,TX,Central,1,0.17,Legacy expense suite,Hiring 10+ sales reps,summitbuildersinc.example.com
+A0233,Redwood Partners,IT Services & Consulting,40,MN,Central,2,0.38,Legacy expense suite,Opened new offices,redwoodpartners.example.com
+A0234,Keystone Software Co,Software / SaaS,371,AZ,Mountain,2,0.18,Legacy expense suite,Raised a funding round,keystonesoftwareco.example.com
+A0235,Vertex Retail,IT Services & Consulting,860,AZ,Mountain,1,0.36,Travel agency + manual expenses,,vertexretail.example.com
+A0236,Beacon Retail,IT Services & Consulting,166,TX,Central,2,0.4,Spreadsheets + email approvals,,beaconretail.example.com
+A0237,Pioneer Foods,Software / SaaS,140,CO,Mountain,1,0.12,Legacy expense suite,,pioneerfoods.example.com
+A0238,Beacon Builders,IT Services & Consulting,605,FL,Eastern,3,0.29,Spreadsheets + email approvals,New CFO / VP Finance hired,beaconbuilders.example.com
+A0239,Redwood Robotics,Construction & Engineering,1322,CA,Pacific,4,0.33,Travel agency + manual expenses,Opened new offices,redwoodrobotics.example.com
+A0240,Silverline Media Inc,Manufacturing,537,NC,Eastern,3,0.16,Legacy expense suite,,silverlinemediainc.example.com
+A0241,Atlas Retail,Professional Services,45,NC,Eastern,2,0.42,Spreadsheets + email approvals,,atlasretail.example.com
+A0242,Atlas Pharma,Software / SaaS,740,IL,Central,3,0.28,Travel agency + manual expenses,Opened new offices,atlaspharma.example.com
+A0243,Cedar Robotics,IT Services & Consulting,1056,IL,Central,1,0.36,Card-only spend tool,Announced cost-cutting program,cedarrobotics.example.com
+A0244,Northstar Labs Corp,Media & Events,178,FL,Eastern,2,0.17,Legacy expense suite,Hiring 10+ sales reps,northstarlabscorp.example.com
+A0245,Maple Analytics Group,Retail,52,CA,Pacific,1,0.09,Travel agency + manual expenses,Raised a funding round,mapleanalyticsgroup.example.com
+A0246,Cedar Energy Inc,Construction & Engineering,368,CA,Pacific,1,0.25,Travel agency + manual expenses,,cedarenergyinc.example.com
+A0247,Crescent Networks Group,Healthcare Services,355,MN,Central,1,0.13,Card-only spend tool,Raised a funding round,crescentnetworksgroup.example.com
+A0248,Northstar Builders,Construction & Engineering,406,FL,Eastern,1,0.36,Spreadsheets + email approvals,New CFO / VP Finance hired,northstarbuilders.example.com
+A0249,Cedar Engineering,Professional Services,772,WA,Pacific,2,0.3,Card-only spend tool,,cedarengineering.example.com
+A0250,Ironwood Builders Inc,Professional Services,1118,MA,Eastern,4,0.42,Legacy expense suite,,ironwoodbuildersinc.example.com
+A0251,Willow Robotics Inc,Media & Events,1048,IL,Central,4,0.27,Card-only spend tool,,willowroboticsinc.example.com
+A0252,Maple Labs Corp,Manufacturing,602,FL,Eastern,2,0.21,Travel agency + manual expenses,Opened new offices,maplelabscorp.example.com
+A0253,Keystone Networks,Media & Events,1010,MA,Eastern,7,0.33,Spreadsheets + email approvals,Opened new offices,keystonenetworks.example.com
+A0254,Lumen Builders Group,Healthcare Services,653,NC,Eastern,1,0.17,Travel agency + manual expenses,,lumenbuildersgroup.example.com
+A0255,Willow Software Co,Construction & Engineering,179,CO,Mountain,1,0.39,Travel agency + manual expenses,Hiring 10+ sales reps,willowsoftwareco.example.com
+A0256,Harbor Engineering Corp,IT Services & Consulting,128,MA,Eastern,1,0.47,Spreadsheets + email approvals,Hiring 10+ sales reps,harborengineeringcorp.example.com
+A0257,Granite Engineering Inc,Logistics,541,AZ,Mountain,3,0.21,Legacy expense suite,Announced cost-cutting program,graniteengineeringinc.example.com
+A0258,Harbor Software,Media & Events,324,NY,Eastern,1,0.43,Legacy expense suite,,harborsoftware.example.com
+A0259,Crescent Partners,Professional Services,478,GA,Eastern,3,0.48,Spreadsheets + email approvals,,crescentpartners.example.com
+A0260,Northstar Networks Co,Logistics,320,CA,Pacific,1,0.28,Legacy expense suite,Announced cost-cutting program,northstarnetworksco.example.com
+A0261,Harbor Energy,Professional Services,250,CO,Mountain,1,0.44,Travel agency + manual expenses,New CFO / VP Finance hired,harborenergy.example.com
+A0262,Pioneer Media,Professional Services,179,NC,Eastern,1,0.48,Modern T&E platform,Raised a funding round,pioneermedia.example.com
+A0263,Harbor Software Group,IT Services & Consulting,188,WA,Pacific,1,0.3,Card-only spend tool,,harborsoftwaregroup.example.com
+A0264,Harbor Services,Construction & Engineering,323,FL,Eastern,1,0.31,Legacy expense suite,New CFO / VP Finance hired,harborservices.example.com
+A0265,Summit Partners,Retail,587,MA,Eastern,2,0.16,Spreadsheets + email approvals,Announced cost-cutting program,summitpartners.example.com
+A0266,Ironwood Analytics,Software / SaaS,746,AZ,Mountain,1,0.1,Modern T&E platform,Raised a funding round,ironwoodanalytics.example.com
+A0267,Prairie Health Co,Professional Services,314,NY,Eastern,4,0.48,Legacy expense suite,Raised a funding round,prairiehealthco.example.com
+A0268,Atlas Networks Group,Retail,333,FL,Eastern,1,0.09,Travel agency + manual expenses,,atlasnetworksgroup.example.com
+A0269,Pioneer Pharma Co,IT Services & Consulting,99,MA,Eastern,1,0.34,Card-only spend tool,,pioneerpharmaco.example.com
+A0270,Orion Health Co,Software / SaaS,326,GA,Eastern,1,0.3,Spreadsheets + email approvals,,orionhealthco.example.com
+A0271,Keystone Analytics,Professional Services,386,TX,Central,1,0.4,Spreadsheets + email approvals,,keystoneanalytics.example.com
+A0272,Willow Analytics Inc,Construction & Engineering,1516,GA,Eastern,5,0.29,Card-only spend tool,Hiring 10+ sales reps,willowanalyticsinc.example.com
+A0273,Lumen Robotics,Construction & Engineering,835,FL,Eastern,2,0.35,Legacy expense suite,,lumenrobotics.example.com
+A0274,Beacon Robotics Co,Professional Services,67,WA,Pacific,1,0.4,Legacy expense suite,,beaconroboticsco.example.com
+A0275,Crescent Software Co,Retail,1122,NC,Eastern,1,0.05,Card-only spend tool,Announced cost-cutting program,crescentsoftwareco.example.com
+A0276,Silverline Engineering Group,Manufacturing,213,NY,Eastern,1,0.16,Spreadsheets + email approvals,Opened new offices,silverlineengineeringgroup.example.com
+A0277,Crescent Consulting Group,Construction & Engineering,560,CO,Mountain,1,0.34,Legacy expense suite,Hiring 10+ sales reps,crescentconsultinggroup.example.com
+A0278,Pioneer Media Co,Manufacturing,388,CA,Pacific,1,0.14,Legacy expense suite,,pioneermediaco.example.com
+A0279,Lumen Pharma Group,Healthcare Services,157,IL,Central,2,0.24,Spreadsheets + email approvals,,lumenpharmagroup.example.com
+A0280,Blue Systems,Retail,443,NY,Eastern,1,0.03,Card-only spend tool,Hiring 10+ sales reps,bluesystems.example.com
+A0281,Northstar Consulting Inc,Professional Services,325,MA,Eastern,2,0.38,Travel agency + manual expenses,Raised a funding round,northstarconsultinginc.example.com
+A0282,Vertex Robotics Inc,Professional Services,51,WA,Pacific,1,0.4,Travel agency + manual expenses,Raised a funding round,vertexroboticsinc.example.com
+A0283,Willow Foods Inc,IT Services & Consulting,73,IL,Central,1,0.37,Spreadsheets + email approvals,Announced cost-cutting program,willowfoodsinc.example.com
+A0284,Crescent Software Corp,IT Services & Consulting,220,MA,Eastern,1,0.43,Spreadsheets + email approvals,Announced cost-cutting program,crescentsoftwarecorp.example.com
+A0285,Beacon Pharma Inc,IT Services & Consulting,188,NY,Eastern,2,0.26,Legacy expense suite,,beaconpharmainc.example.com
+A0286,Willow Systems,Manufacturing,564,FL,Eastern,4,0.12,Spreadsheets + email approvals,Raised a funding round,willowsystems.example.com
+A0287,Silverline Consulting Group,Healthcare Services,317,FL,Eastern,1,0.2,Spreadsheets + email approvals,Opened new offices,silverlineconsultinggroup.example.com
+A0288,Orion Labs,Manufacturing,253,IL,Central,2,0.2,Legacy expense suite,Hiring 10+ sales reps,orionlabs.example.com
+A0289,Maple Health Inc,Logistics,40,FL,Eastern,1,0.24,Modern T&E platform,Raised a funding round,maplehealthinc.example.com
+A0290,Prairie Engineering Co,Software / SaaS,579,AZ,Mountain,1,0.19,Spreadsheets + email approvals,,prairieengineeringco.example.com
+A0291,Keystone Partners,Professional Services,535,AZ,Mountain,2,0.46,Spreadsheets + email approvals,,keystonepartners.example.com
+A0292,Crescent Logistics,Construction & Engineering,187,FL,Eastern,1,0.28,Modern T&E platform,,crescentlogistics.example.com
+A0293,Summit Robotics Inc,Professional Services,152,NC,Eastern,3,0.37,Card-only spend tool,,summitroboticsinc.example.com
+A0294,Cedar Media,IT Services & Consulting,281,FL,Eastern,1,0.24,Spreadsheets + email approvals,Opened new offices,cedarmedia.example.com
+A0295,Orion Retail Corp,IT Services & Consulting,126,MA,Eastern,1,0.4,Spreadsheets + email approvals,,orionretailcorp.example.com
+A0296,Crescent Foods,Software / SaaS,257,TX,Central,1,0.26,Legacy expense suite,Raised a funding round,crescentfoods.example.com
+A0297,Ironwood Engineering,Retail,570,CA,Pacific,5,0.08,Legacy expense suite,,ironwoodengineering.example.com
+A0298,Summit Robotics Group,Retail,40,AZ,Mountain,1,0.07,Legacy expense suite,Announced cost-cutting program,summitroboticsgroup.example.com
+A0299,Beacon Networks Group,Software / SaaS,177,TX,Central,3,0.27,Spreadsheets + email approvals,,beaconnetworksgroup.example.com
+A0300,Summit Foods Corp,Logistics,1492,MN,Central,1,0.31,Legacy expense suite,,summitfoodscorp.example.com

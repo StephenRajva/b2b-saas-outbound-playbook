@@ -1,0 +1,754 @@
+account_id,email,persona,subject_variant,channel_mix,emails_sent,call_attempts,call_hour_local,call_connected,replied,positive_reply,meeting_booked
+A0001,drew.carter@harborlabs.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0001,quinn.garcia@harborlabs.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0001,riley.shah@harborlabs.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0002,drew.murphy@willowconsulting.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0002,alex.bennett@willowconsulting.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,15.0,False,False,False,False
+A0002,quinn.kim@willowconsulting.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0003,alex.reyes@lumenretail.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0003,jamie.brooks@lumenretail.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0004,morgan.patel@vertexnetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0004,casey.garcia@vertexnetworks.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0005,taylor.garcia@bluehealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0005,parker.nguyen@bluehealth.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0005,jamie.lopez@bluehealth.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0006,casey.garcia@ironwoodlogistics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0006,parker.murphy@ironwoodlogistics.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0006,avery.brooks@ironwoodlogistics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,9.0,False,False,False,False
+A0007,parker.murphy@summitbuilders.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0007,taylor.shah@summitbuilders.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,True,False,False,False
+A0007,reese.ford@summitbuilders.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0008,riley.nguyen@maplesystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0008,jordan.ford@maplesystems.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0008,jamie.murphy@maplesystems.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,13.0,False,False,False,False
+A0009,taylor.lopez@harbornetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0009,taylor.reyes@harbornetworks.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0010,morgan.bennett@vertexmedia.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0010,avery.brooks@vertexmedia.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0010,quinn.kim@vertexmedia.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,False
+A0011,parker.ford@atlasengineering.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0011,jordan.kim@atlasengineering.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,9.0,False,True,True,True
+A0012,casey.patel@willowpartners.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0012,alex.patel@willowpartners.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0012,jamie.shah@willowpartners.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0013,taylor.ford@pioneerlabs.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0013,riley.carter@pioneerlabs.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0013,jamie.patel@pioneerlabs.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0014,casey.murphy@redwoodservices.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0014,taylor.kim@redwoodservices.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0015,alex.reyes@granitelabs.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,12.0,False,False,False,False
+A0015,parker.shah@granitelabs.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,14.0,False,False,False,False
+A0015,taylor.garcia@granitelabs.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0016,casey.garcia@northstarconsulting.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0016,riley.carter@northstarconsulting.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0017,parker.brooks@harborengineering.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0017,taylor.bennett@harborengineering.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0018,alex.garcia@lumenlabs.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0018,casey.murphy@lumenlabs.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0018,quinn.lopez@lumenlabs.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0019,drew.carter@bluelabs.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0019,alex.lopez@bluelabs.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0020,taylor.reyes@vertexmediainc.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,14.0,True,False,False,False
+A0020,casey.bennett@vertexmediainc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0020,jamie.reyes@vertexmediainc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0021,jordan.shah@cedarhealth.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,15.0,False,False,False,False
+A0021,jamie.carter@cedarhealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0022,jamie.brooks@cedarbuilders.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,17.0,False,False,False,False
+A0022,taylor.carter@cedarbuilders.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0023,alex.nguyen@beaconsoftware.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0023,riley.bennett@beaconsoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0024,jordan.lopez@summitmedia.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0024,drew.shah@summitmedia.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0025,drew.reyes@redwoodlabs.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0025,alex.garcia@redwoodlabs.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0025,taylor.brooks@redwoodlabs.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0026,jordan.kim@lumenlabscorp.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0026,parker.shah@lumenlabscorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0026,riley.shah@lumenlabscorp.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0027,reese.patel@prairierobotics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,14.0,True,False,False,False
+A0027,alex.brooks@prairierobotics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0027,quinn.bennett@prairierobotics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,15.0,False,False,False,False
+A0028,quinn.shah@orionhealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0028,drew.lopez@orionhealth.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0029,avery.shah@maplemedia.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0029,parker.reyes@maplemedia.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0030,parker.kim@northstaranalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0030,drew.reyes@northstaranalytics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0031,taylor.nguyen@lumenbuilders.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0031,reese.carter@lumenbuilders.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0031,reese.carter@lumenbuilders.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0032,reese.brooks@summitrobotics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,False,False
+A0032,parker.ford@summitrobotics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0032,morgan.bennett@summitrobotics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0033,taylor.murphy@graniteengineering.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0033,casey.shah@graniteengineering.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0034,parker.kim@lumenanalytics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,False,False,False
+A0034,reese.murphy@lumenanalytics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0034,jordan.carter@lumenanalytics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0035,morgan.lopez@beaconlogistics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0035,casey.reyes@beaconlogistics.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0035,drew.reyes@beaconlogistics.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0036,quinn.reyes@lumenlabsco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0036,quinn.ford@lumenlabsco.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0036,taylor.carter@lumenlabsco.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0037,quinn.murphy@granitesystems.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0037,riley.kim@granitesystems.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0037,drew.shah@granitesystems.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0038,jamie.ford@atlasenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0038,reese.lopez@atlasenergy.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0038,quinn.kim@atlasenergy.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0039,reese.reyes@silverlineenergy.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0039,alex.shah@silverlineenergy.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0039,drew.shah@silverlineenergy.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0040,jordan.bennett@keystonesoftware.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,15.0,False,False,False,False
+A0040,morgan.patel@keystonesoftware.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0041,casey.lopez@granitefoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,False,False
+A0041,quinn.bennett@granitefoods.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0042,reese.kim@bluepartners.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0042,riley.kim@bluepartners.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0043,taylor.carter@atlasnetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0043,morgan.reyes@atlasnetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0044,parker.ford@northstarenergy.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0044,riley.shah@northstarenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0044,jordan.shah@northstarenergy.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0045,reese.lopez@crescentsystems.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0045,riley.garcia@crescentsystems.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,14.0,False,False,False,False
+A0045,taylor.garcia@crescentsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,9.0,False,False,False,False
+A0046,jordan.shah@beaconlogisticsco.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0046,jamie.bennett@beaconlogisticsco.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0046,drew.reyes@beaconlogisticsco.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,True,True,True
+A0047,morgan.patel@maplepharma.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0047,riley.shah@maplepharma.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0048,jamie.bennett@granitelabsinc.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0048,quinn.ford@granitelabsinc.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,15.0,True,False,False,False
+A0048,reese.nguyen@granitelabsinc.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0049,drew.garcia@redwoodengineering.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0049,reese.carter@redwoodengineering.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0049,jamie.bennett@redwoodengineering.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0050,drew.ford@willowpartnersinc.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,15.0,True,False,False,False
+A0050,alex.murphy@willowpartnersinc.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0051,avery.carter@crescentnetworks.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0051,morgan.ford@crescentnetworks.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0052,parker.lopez@pioneerbuilders.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0052,taylor.garcia@pioneerbuilders.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0052,quinn.shah@pioneerbuilders.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,17.0,False,True,True,False
+A0053,riley.murphy@atlasfoods.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0053,parker.lopez@atlasfoods.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0053,morgan.carter@atlasfoods.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0054,alex.garcia@keystonefoods.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,10.0,True,True,True,False
+A0054,morgan.bennett@keystonefoods.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0055,jordan.kim@beaconnetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,2,12.0,False,False,False,False
+A0055,quinn.lopez@beaconnetworks.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0055,jamie.shah@beaconnetworks.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,13.0,False,False,False,False
+A0056,morgan.nguyen@granitesoftware.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,14.0,False,False,False,False
+A0056,jamie.bennett@granitesoftware.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0057,drew.patel@beaconpharma.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0057,avery.lopez@beaconpharma.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0058,riley.shah@harborbuilders.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0058,drew.patel@harborbuilders.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0059,jamie.nguyen@beaconrobotics.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,13.0,False,False,False,False
+A0059,morgan.murphy@beaconrobotics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0060,alex.bennett@pioneersoftware.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0060,alex.lopez@pioneersoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,9.0,False,False,False,False
+A0060,parker.nguyen@pioneersoftware.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0061,alex.reyes@lumenservices.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0061,reese.shah@lumenservices.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0061,avery.shah@lumenservices.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0062,parker.shah@prairiesoftware.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0062,reese.reyes@prairiesoftware.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0063,avery.ford@atlasfoodsgroup.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0063,drew.carter@atlasfoodsgroup.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0063,reese.garcia@atlasfoodsgroup.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0064,avery.reyes@willowrobotics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0064,parker.patel@willowrobotics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,9.0,False,False,False,False
+A0065,avery.murphy@cedarlogistics.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0065,reese.ford@cedarlogistics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0066,drew.kim@ironwoodservices.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,False
+A0066,riley.murphy@ironwoodservices.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0066,quinn.nguyen@ironwoodservices.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,13.0,False,False,False,False
+A0067,drew.lopez@maplerobotics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0067,reese.nguyen@maplerobotics.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0067,taylor.bennett@maplerobotics.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,12.0,False,False,False,False
+A0068,riley.lopez@cedarenergy.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,15.0,False,False,False,False
+A0068,avery.reyes@cedarenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0069,parker.carter@granitesystemsgroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0069,taylor.garcia@granitesystemsgroup.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0070,jordan.carter@lumenpartners.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0070,reese.brooks@lumenpartners.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0071,parker.bennett@silverlineanalytics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0071,drew.lopez@silverlineanalytics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0071,drew.garcia@silverlineanalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0072,taylor.garcia@harborretail.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,16.0,False,False,False,False
+A0072,riley.shah@harborretail.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0073,casey.shah@harborfoods.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0073,jamie.nguyen@harborfoods.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0073,riley.carter@harborfoods.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0074,jordan.carter@northstarnetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,9.0,False,True,True,False
+A0074,avery.shah@northstarnetworks.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0074,taylor.brooks@northstarnetworks.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0075,reese.shah@mapleretail.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0075,riley.murphy@mapleretail.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0075,morgan.kim@mapleretail.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0076,avery.carter@willowanalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0076,casey.reyes@willowanalytics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0076,parker.garcia@willowanalytics.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0077,riley.murphy@redwoodenergy.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0077,quinn.bennett@redwoodenergy.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0078,reese.brooks@maplebuilders.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,11.0,False,False,False,False
+A0078,alex.lopez@maplebuilders.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0079,morgan.bennett@willowpartnersgroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0079,reese.ford@willowpartnersgroup.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0079,taylor.lopez@willowpartnersgroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0080,quinn.patel@vertexfoods.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,3,13.0,True,False,False,False
+A0080,jamie.kim@vertexfoods.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0081,taylor.shah@graniteengineeringcorp.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0081,drew.garcia@graniteengineeringcorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0081,jordan.bennett@graniteengineeringcorp.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0082,parker.patel@summitsystems.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0082,morgan.garcia@summitsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0083,quinn.reyes@lumennetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,2,12.0,False,False,False,False
+A0083,taylor.ford@lumennetworks.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0083,riley.nguyen@lumennetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0084,taylor.nguyen@granitepartners.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0084,drew.carter@granitepartners.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0085,jordan.ford@pioneeranalytics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,15.0,False,False,False,False
+A0085,casey.lopez@pioneeranalytics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0086,parker.brooks@prairieenergy.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0086,jamie.shah@prairieenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0086,drew.kim@prairieenergy.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0087,taylor.patel@redwoodnetworks.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0087,casey.reyes@redwoodnetworks.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,9.0,False,False,False,False
+A0088,jordan.bennett@northstarconsultinggroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0088,jordan.brooks@northstarconsultinggroup.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0089,quinn.shah@lumenpharma.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0089,jamie.kim@lumenpharma.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0089,alex.carter@lumenpharma.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,13.0,True,False,False,False
+A0090,quinn.reyes@beaconservices.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0090,morgan.murphy@beaconservices.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,15.0,False,False,False,False
+A0090,reese.patel@beaconservices.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,11.0,False,False,False,False
+A0091,parker.shah@ironwoodhealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,True,False,False
+A0091,reese.shah@ironwoodhealth.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,True,False,False,False
+A0091,casey.lopez@ironwoodhealth.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0092,reese.kim@northstarlabs.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0092,jamie.murphy@northstarlabs.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0093,riley.nguyen@harborfoodsco.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0093,riley.lopez@harborfoodsco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0094,reese.ford@harboranalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0094,casey.garcia@harboranalytics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0095,jamie.nguyen@harborfoodsgroup.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0095,morgan.carter@harborfoodsgroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0096,jordan.patel@crescentenergy.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0096,reese.brooks@crescentenergy.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0097,quinn.brooks@cedarhealthinc.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0097,parker.lopez@cedarhealthinc.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0097,riley.patel@cedarhealthinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0098,avery.kim@prairieservices.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0098,jordan.murphy@prairieservices.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0098,avery.kim@prairieservices.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0099,casey.patel@mapleservices.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0099,jordan.brooks@mapleservices.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0099,taylor.murphy@mapleservices.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0100,avery.carter@summitengineering.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0100,morgan.kim@summitengineering.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0100,riley.lopez@summitengineering.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0101,jamie.bennett@blueretail.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0101,riley.reyes@blueretail.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0102,alex.patel@cedarpharma.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0102,parker.nguyen@cedarpharma.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0102,avery.nguyen@cedarpharma.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0103,parker.nguyen@beaconconsulting.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0103,alex.lopez@beaconconsulting.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0103,morgan.brooks@beaconconsulting.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0104,riley.bennett@silverlineretail.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0104,drew.murphy@silverlineretail.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0105,parker.garcia@willownetworks.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0105,drew.kim@willownetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0105,taylor.murphy@willownetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0106,drew.murphy@keystonepharma.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0106,riley.reyes@keystonepharma.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,12.0,False,False,False,False
+A0107,alex.murphy@keystonefoodscorp.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,15.0,True,False,False,False
+A0107,drew.kim@keystonefoodscorp.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0107,morgan.patel@keystonefoodscorp.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0108,parker.reyes@pioneernetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0108,avery.reyes@pioneernetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0109,drew.shah@summitfoods.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0109,drew.shah@summitfoods.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0110,riley.nguyen@prairieanalytics.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,17.0,False,True,False,False
+A0110,morgan.garcia@prairieanalytics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0111,reese.nguyen@crescentanalytics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0111,morgan.ford@crescentanalytics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0111,casey.shah@crescentanalytics.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0112,morgan.garcia@beaconconsultingco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0112,casey.patel@beaconconsultingco.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,10.0,False,False,False,False
+A0113,riley.reyes@graniteservices.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0113,drew.bennett@graniteservices.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0114,avery.garcia@pioneeranalyticsgroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0114,riley.reyes@pioneeranalyticsgroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0114,quinn.carter@pioneeranalyticsgroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0115,quinn.ford@pioneerpharma.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0115,jamie.murphy@pioneerpharma.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0115,casey.brooks@pioneerpharma.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0116,quinn.bennett@vertexrobotics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0116,riley.kim@vertexrobotics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0116,casey.garcia@vertexrobotics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0117,morgan.nguyen@granitelogistics.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0117,jamie.reyes@granitelogistics.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,False
+A0118,casey.brooks@prairiepartners.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0118,drew.kim@prairiepartners.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0119,parker.kim@ironwoodretail.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0119,morgan.ford@ironwoodretail.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,9.0,False,True,False,False
+A0119,quinn.carter@ironwoodretail.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,False,False,False
+A0120,taylor.carter@keystonerobotics.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,True,False,False
+A0120,taylor.bennett@keystonerobotics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0120,casey.kim@keystonerobotics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0121,morgan.garcia@blueconsulting.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0121,taylor.kim@blueconsulting.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0122,alex.patel@granitehealth.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0122,jamie.kim@granitehealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0122,casey.kim@granitehealth.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0123,avery.ford@mapleanalytics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,True,False,False
+A0123,avery.patel@mapleanalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0124,quinn.lopez@northstarsoftware.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0124,jamie.nguyen@northstarsoftware.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,True,True,True
+A0124,reese.carter@northstarsoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0125,reese.patel@silverlinesoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0125,avery.kim@silverlinesoftware.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0126,parker.ford@maplepartners.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0126,riley.lopez@maplepartners.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0126,drew.kim@maplepartners.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0127,parker.carter@ironwoodsoftware.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,9.0,False,True,True,True
+A0127,casey.patel@ironwoodsoftware.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0127,alex.brooks@ironwoodsoftware.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,True,False,False,False
+A0128,alex.patel@atlashealth.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0128,avery.carter@atlashealth.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0128,casey.lopez@atlashealth.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,16.0,False,True,False,False
+A0129,jordan.ford@orionretail.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0129,riley.murphy@orionretail.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0129,drew.bennett@orionretail.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0130,jordan.reyes@granitenetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0130,riley.murphy@granitenetworks.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0130,drew.ford@granitenetworks.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0131,riley.shah@crescentconsulting.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0131,reese.patel@crescentconsulting.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0132,taylor.garcia@ironwoodretailgroup.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0132,alex.bennett@ironwoodretailgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0133,casey.patel@willowfoods.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0133,jamie.shah@willowfoods.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0134,drew.reyes@atlashealthcorp.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0134,riley.bennett@atlashealthcorp.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0134,parker.nguyen@atlashealthcorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,False,False,False
+A0135,parker.lopez@summitlogistics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,15.0,False,False,False,False
+A0135,jamie.nguyen@summitlogistics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0136,morgan.shah@mapleengineering.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0136,casey.reyes@mapleengineering.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0136,riley.lopez@mapleengineering.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0137,quinn.kim@maplelogistics.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0137,taylor.garcia@maplelogistics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0138,alex.murphy@silverlinemedia.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0138,jamie.bennett@silverlinemedia.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0139,taylor.lopez@willowpharma.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0139,casey.garcia@willowpharma.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,9.0,False,False,False,False
+A0139,morgan.carter@willowpharma.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0140,jordan.lopez@lumenanalyticsgroup.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0140,jordan.carter@lumenanalyticsgroup.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,True,False,False
+A0140,jordan.kim@lumenanalyticsgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,9.0,False,True,True,True
+A0141,avery.ford@willowenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0141,reese.nguyen@willowenergy.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0141,alex.murphy@willowenergy.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0142,casey.ford@willowengineering.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0142,taylor.lopez@willowengineering.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0143,quinn.ford@crescentretail.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0143,avery.brooks@crescentretail.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0143,morgan.carter@crescentretail.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0144,parker.lopez@prairiefoods.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0144,taylor.garcia@prairiefoods.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0144,jordan.ford@prairiefoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0145,reese.carter@prairiehealth.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0145,quinn.brooks@prairiehealth.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0145,taylor.patel@prairiehealth.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0146,avery.patel@pioneersystems.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0146,jamie.carter@pioneersystems.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,True,True,False
+A0146,quinn.murphy@pioneersystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0147,riley.shah@blueservices.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0147,morgan.lopez@blueservices.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0147,taylor.shah@blueservices.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0148,reese.ford@silverlinefoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0148,drew.ford@silverlinefoods.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0148,parker.bennett@silverlinefoods.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,11.0,False,False,False,False
+A0149,avery.kim@prairiesystems.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0149,jamie.lopez@prairiesystems.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0149,jordan.nguyen@prairiesystems.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0150,riley.kim@graniteservicesco.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0150,drew.nguyen@graniteservicesco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0151,riley.murphy@keystoneenergy.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0151,casey.garcia@keystoneenergy.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0152,jamie.shah@northstarmedia.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0152,avery.reyes@northstarmedia.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0153,reese.brooks@maplehealth.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0153,taylor.nguyen@maplehealth.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0154,parker.shah@cedarservices.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,3,12.0,True,False,False,False
+A0154,alex.shah@cedarservices.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0155,taylor.carter@crescenthealth.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0155,taylor.nguyen@crescenthealth.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0155,casey.patel@crescenthealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,15.0,True,False,False,False
+A0156,parker.garcia@northstarsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0156,parker.murphy@northstarsystems.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0157,casey.kim@willowlogistics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0157,riley.patel@willowlogistics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0157,parker.garcia@willowlogistics.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,14.0,False,False,False,False
+A0158,parker.lopez@crescentbuilders.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0158,avery.kim@crescentbuilders.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0159,reese.reyes@harborlabsco.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0159,taylor.reyes@harborlabsco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0160,casey.murphy@graniteenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0160,taylor.ford@graniteenergy.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,True,False,False
+A0161,casey.kim@ironwoodlogisticsco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0161,jamie.lopez@ironwoodlogisticsco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0162,reese.bennett@vertexenergy.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0162,jordan.kim@vertexenergy.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,11.0,False,False,False,False
+A0162,drew.kim@vertexenergy.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0163,jamie.brooks@lumenpartnerscorp.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0163,casey.lopez@lumenpartnerscorp.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0164,casey.lopez@crescentengineering.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0164,drew.shah@crescentengineering.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0165,avery.carter@lumenretailco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0165,jordan.murphy@lumenretailco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0166,avery.murphy@cedarlogisticscorp.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0166,alex.shah@cedarlogisticscorp.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0166,drew.reyes@cedarlogisticscorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0167,alex.brooks@crescentengineeringco.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,14.0,True,False,False,False
+A0167,alex.murphy@crescentengineeringco.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0168,jamie.reyes@prairieroboticsco.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,13.0,False,False,False,False
+A0168,parker.lopez@prairieroboticsco.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0168,jordan.murphy@prairieroboticsco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0169,parker.garcia@harborfoodsinc.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0169,drew.shah@harborfoodsinc.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,True,True,True
+A0170,drew.murphy@pioneerhealth.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0170,morgan.shah@pioneerhealth.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,17.0,False,False,False,False
+A0170,quinn.murphy@pioneerhealth.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0171,alex.brooks@orionanalytics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0171,taylor.shah@orionanalytics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0172,taylor.bennett@crescentsoftware.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0172,jordan.shah@crescentsoftware.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0173,parker.reyes@maplenetworks.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0173,casey.murphy@maplenetworks.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0173,parker.lopez@maplenetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0174,alex.shah@silverlinenetworks.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0174,casey.patel@silverlinenetworks.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0174,drew.patel@silverlinenetworks.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0175,casey.kim@lumenenergy.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0175,jordan.brooks@lumenenergy.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0175,riley.murphy@lumenenergy.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0176,casey.lopez@vertexanalytics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0176,quinn.carter@vertexanalytics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0176,avery.nguyen@vertexanalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0177,morgan.kim@keystoneretail.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0177,avery.patel@keystoneretail.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0177,casey.ford@keystoneretail.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0178,taylor.murphy@harbormedia.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0178,morgan.bennett@harbormedia.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0178,avery.garcia@harbormedia.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0179,avery.shah@cedarsoftware.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0179,jordan.garcia@cedarsoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0180,casey.nguyen@atlassoftware.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0180,avery.brooks@atlassoftware.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,9.0,False,True,True,True
+A0181,morgan.shah@atlasenergyco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0181,drew.nguyen@atlasenergyco.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0181,casey.lopez@atlasenergyco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,False,False
+A0182,quinn.patel@northstarfoods.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0182,taylor.nguyen@northstarfoods.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0182,jamie.ford@northstarfoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0183,parker.brooks@cedarsystems.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0183,casey.bennett@cedarsystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,11.0,True,False,False,False
+A0183,casey.reyes@cedarsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0184,taylor.lopez@summitroboticsco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0184,taylor.carter@summitroboticsco.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0185,drew.lopez@summitanalytics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0185,casey.patel@summitanalytics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0185,drew.ford@summitanalytics.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0186,parker.nguyen@crescentpharma.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0186,casey.carter@crescentpharma.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0187,taylor.lopez@summitsystemsgroup.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0187,alex.shah@summitsystemsgroup.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0188,riley.shah@summitlogisticsinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0188,quinn.garcia@summitlogisticsinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,False,False,False,False
+A0188,quinn.carter@summitlogisticsinc.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0189,avery.brooks@northstarlogistics.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0189,parker.nguyen@northstarlogistics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0190,riley.nguyen@bluefoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0190,morgan.shah@bluefoods.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0191,parker.patel@willowengineeringinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0191,alex.garcia@willowengineeringinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0192,riley.bennett@silverlineengineering.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0192,avery.nguyen@silverlineengineering.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0192,casey.kim@silverlineengineering.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0193,jamie.murphy@beaconmedia.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0193,quinn.lopez@beaconmedia.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0193,jordan.murphy@beaconmedia.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0194,quinn.kim@willowsoftware.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0194,taylor.ford@willowsoftware.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0194,casey.ford@willowsoftware.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0195,casey.shah@crescentpharmacorp.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0195,drew.lopez@crescentpharmacorp.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0195,jamie.nguyen@crescentpharmacorp.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0196,quinn.kim@prairieengineering.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0196,avery.kim@prairieengineering.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0196,alex.garcia@prairieengineering.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0197,parker.lopez@harborsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0197,alex.brooks@harborsystems.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0197,jamie.patel@harborsystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0198,quinn.bennett@redwoodpharma.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0198,taylor.shah@redwoodpharma.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0199,quinn.garcia@lumenmedia.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0199,riley.nguyen@lumenmedia.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0200,reese.nguyen@ironwoodbuilders.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0200,riley.nguyen@ironwoodbuilders.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0200,reese.garcia@ironwoodbuilders.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0201,avery.nguyen@pioneerretail.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,16.0,True,False,False,False
+A0201,riley.shah@pioneerretail.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0202,jordan.shah@keystoneservices.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0202,alex.lopez@keystoneservices.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0203,taylor.carter@crescentanalyticsgroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,15.0,True,False,False,False
+A0203,parker.shah@crescentanalyticsgroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0204,jordan.patel@summitengineeringco.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0204,jordan.reyes@summitengineeringco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0204,parker.ford@summitengineeringco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0205,reese.brooks@lumenenergycorp.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,15.0,False,False,False,False
+A0205,reese.murphy@lumenenergycorp.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0205,avery.garcia@lumenenergycorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0206,alex.patel@lumenmediainc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,13.0,False,False,False,False
+A0206,taylor.ford@lumenmediainc.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,14.0,False,False,False,False
+A0207,quinn.reyes@maplelabs.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0207,quinn.garcia@maplelabs.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0207,casey.shah@maplelabs.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,17.0,False,False,False,False
+A0208,quinn.brooks@maplebuildersinc.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,17.0,False,True,False,False
+A0208,jordan.nguyen@maplebuildersinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0209,drew.murphy@silverlinesystems.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,10.0,False,False,False,False
+A0209,morgan.brooks@silverlinesystems.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0209,quinn.lopez@silverlinesystems.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0210,morgan.lopez@keystonelabs.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0210,drew.garcia@keystonelabs.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0211,parker.garcia@silverlineconsulting.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0211,jordan.bennett@silverlineconsulting.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0211,jordan.shah@silverlineconsulting.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0212,parker.lopez@vertexroboticsco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,False,False,False
+A0212,casey.kim@vertexroboticsco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0213,alex.reyes@pioneerconsulting.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0213,morgan.brooks@pioneerconsulting.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0214,alex.bennett@beaconhealth.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,14.0,False,False,False,False
+A0214,alex.carter@beaconhealth.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0214,reese.ford@beaconhealth.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0215,casey.bennett@harborbuildersco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0215,riley.shah@harborbuildersco.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0215,parker.patel@harborbuildersco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0216,quinn.murphy@summitengineeringgroup.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0216,jamie.patel@summitengineeringgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0217,taylor.garcia@summitlabs.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0217,jamie.shah@summitlabs.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0218,morgan.brooks@ironwoodnetworks.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0218,jamie.nguyen@ironwoodnetworks.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,False,False
+A0219,casey.ford@harborlogistics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0219,morgan.ford@harborlogistics.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0220,riley.lopez@cedarpharmacorp.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0220,alex.carter@cedarpharmacorp.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0220,avery.nguyen@cedarpharmacorp.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0221,parker.kim@harbormediacorp.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0221,parker.bennett@harbormediacorp.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,True,False,False
+A0222,drew.kim@mapleservicesco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0222,parker.ford@mapleservicesco.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,True,True,True
+A0223,casey.shah@orionsystems.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0223,reese.patel@orionsystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0224,morgan.reyes@granitenetworksgroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0224,jamie.shah@granitenetworksgroup.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0224,taylor.patel@granitenetworksgroup.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0225,quinn.shah@redwoodfoods.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0225,drew.murphy@redwoodfoods.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0225,reese.murphy@redwoodfoods.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0226,reese.patel@granitehealthinc.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0226,alex.ford@granitehealthinc.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0226,avery.murphy@granitehealthinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0227,drew.lopez@keystoneretailco.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0227,quinn.murphy@keystoneretailco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,15.0,False,False,False,False
+A0227,quinn.shah@keystoneretailco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0228,drew.murphy@cedarconsulting.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0228,riley.reyes@cedarconsulting.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,True,True,True
+A0229,taylor.patel@crescentlabs.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,True,True,False
+A0229,taylor.garcia@crescentlabs.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0229,alex.carter@crescentlabs.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0230,taylor.brooks@harborconsulting.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,12.0,False,True,True,False
+A0230,alex.nguyen@harborconsulting.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,15.0,True,False,False,False
+A0231,parker.garcia@cedarconsultinggroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0231,quinn.shah@cedarconsultinggroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0232,quinn.brooks@summitbuildersinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0232,quinn.carter@summitbuildersinc.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0232,jordan.brooks@summitbuildersinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0233,reese.bennett@redwoodpartners.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0233,alex.carter@redwoodpartners.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0234,morgan.patel@keystonesoftwareco.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0234,alex.garcia@keystonesoftwareco.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0235,quinn.ford@vertexretail.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0235,taylor.murphy@vertexretail.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0236,jamie.murphy@beaconretail.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0236,reese.bennett@beaconretail.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0237,riley.brooks@pioneerfoods.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0237,alex.murphy@pioneerfoods.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0237,avery.murphy@pioneerfoods.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0238,morgan.lopez@beaconbuilders.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0238,taylor.reyes@beaconbuilders.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0238,jamie.lopez@beaconbuilders.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,12.0,False,False,False,False
+A0239,riley.brooks@redwoodrobotics.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0239,parker.ford@redwoodrobotics.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0239,drew.lopez@redwoodrobotics.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0240,jordan.brooks@silverlinemediainc.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0240,casey.shah@silverlinemediainc.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0240,morgan.carter@silverlinemediainc.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0241,alex.carter@atlasretail.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0241,casey.shah@atlasretail.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0242,alex.garcia@atlaspharma.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0242,reese.murphy@atlaspharma.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0242,morgan.lopez@atlaspharma.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0243,jamie.carter@cedarrobotics.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0243,reese.carter@cedarrobotics.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0244,alex.murphy@northstarlabscorp.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0244,morgan.ford@northstarlabscorp.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,3,14.0,False,False,False,False
+A0244,morgan.reyes@northstarlabscorp.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0245,casey.shah@mapleanalyticsgroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0245,casey.patel@mapleanalyticsgroup.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0246,jordan.garcia@cedarenergyinc.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0246,morgan.brooks@cedarenergyinc.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,17.0,False,False,False,False
+A0247,quinn.ford@crescentnetworksgroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,1,13.0,False,False,False,False
+A0247,drew.ford@crescentnetworksgroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,17.0,False,False,False,False
+A0247,jamie.nguyen@crescentnetworksgroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0248,jamie.nguyen@northstarbuilders.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0248,jamie.garcia@northstarbuilders.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0248,taylor.garcia@northstarbuilders.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0249,alex.patel@cedarengineering.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0249,quinn.shah@cedarengineering.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0249,taylor.brooks@cedarengineering.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0250,taylor.brooks@ironwoodbuildersinc.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0250,jamie.nguyen@ironwoodbuildersinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,15.0,False,False,False,False
+A0250,jordan.lopez@ironwoodbuildersinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,True,False,False
+A0251,casey.kim@willowroboticsinc.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0251,jamie.nguyen@willowroboticsinc.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0251,reese.carter@willowroboticsinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,9.0,True,True,False,False
+A0252,jamie.patel@maplelabscorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0252,avery.shah@maplelabscorp.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0252,riley.shah@maplelabscorp.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,10.0,False,True,False,False
+A0253,avery.ford@keystonenetworks.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0253,alex.kim@keystonenetworks.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0253,drew.ford@keystonenetworks.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0254,casey.reyes@lumenbuildersgroup.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,1,9.0,False,False,False,False
+A0254,jordan.reyes@lumenbuildersgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0254,jamie.nguyen@lumenbuildersgroup.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,False,False,False
+A0255,alex.brooks@willowsoftwareco.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,True,False,False
+A0255,morgan.brooks@willowsoftwareco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0255,quinn.brooks@willowsoftwareco.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,True,True,True
+A0256,jamie.reyes@harborengineeringcorp.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0256,jamie.kim@harborengineeringcorp.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0256,jamie.ford@harborengineeringcorp.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0257,jamie.ford@graniteengineeringinc.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0257,casey.lopez@graniteengineeringinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0257,taylor.garcia@graniteengineeringinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0258,quinn.carter@harborsoftware.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0258,avery.shah@harborsoftware.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,True,True,True
+A0259,parker.patel@crescentpartners.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0259,reese.bennett@crescentpartners.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0260,jamie.carter@northstarnetworksco.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0260,reese.carter@northstarnetworksco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,16.0,False,False,False,False
+A0260,taylor.ford@northstarnetworksco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0261,morgan.reyes@harborenergy.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0261,avery.shah@harborenergy.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0262,avery.shah@pioneermedia.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0262,jordan.garcia@pioneermedia.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0262,quinn.bennett@pioneermedia.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0263,morgan.ford@harborsoftwaregroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,1,12.0,False,False,False,False
+A0263,avery.nguyen@harborsoftwaregroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0263,avery.carter@harborsoftwaregroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,15.0,False,True,False,False
+A0264,reese.garcia@harborservices.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0264,drew.ford@harborservices.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0265,casey.brooks@summitpartners.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn + Call,4,2,10.0,False,False,False,False
+A0265,jamie.garcia@summitpartners.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0266,reese.bennett@ironwoodanalytics.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0266,avery.shah@ironwoodanalytics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,False,False
+A0267,parker.ford@prairiehealthco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0267,riley.ford@prairiehealthco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,True,True,False
+A0268,casey.patel@atlasnetworksgroup.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0268,drew.kim@atlasnetworksgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0268,casey.brooks@atlasnetworksgroup.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0269,reese.reyes@pioneerpharmaco.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0269,riley.brooks@pioneerpharmaco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0270,parker.murphy@orionhealthco.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,True,False,False
+A0270,riley.brooks@orionhealthco.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0271,parker.garcia@keystoneanalytics.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0271,riley.ford@keystoneanalytics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0272,casey.reyes@willowanalyticsinc.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0272,drew.garcia@willowanalyticsinc.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0273,jamie.reyes@lumenrobotics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn + Call,4,1,10.0,False,True,False,False
+A0273,alex.reyes@lumenrobotics.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0273,reese.patel@lumenrobotics.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0274,jamie.kim@beaconroboticsco.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0274,reese.kim@beaconroboticsco.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,14.0,False,False,False,False
+A0274,morgan.patel@beaconroboticsco.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0275,avery.lopez@crescentsoftwareco.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,2,14.0,False,False,False,False
+A0275,quinn.kim@crescentsoftwareco.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0275,jordan.reyes@crescentsoftwareco.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0276,jamie.shah@silverlineengineeringgroup.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0276,alex.shah@silverlineengineeringgroup.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,True,False,False
+A0276,quinn.kim@silverlineengineeringgroup.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0277,alex.lopez@crescentconsultinggroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0277,morgan.bennett@crescentconsultinggroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0278,riley.kim@pioneermediaco.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0278,jamie.bennett@pioneermediaco.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0278,drew.nguyen@pioneermediaco.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0279,quinn.lopez@lumenpharmagroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0279,parker.bennett@lumenpharmagroup.example.com,HR / People Ops Head,B: question subject,Email only,4,0,,False,False,False,False
+A0280,parker.ford@bluesystems.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0280,taylor.nguyen@bluesystems.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0280,taylor.murphy@bluesystems.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0281,casey.murphy@northstarconsultinginc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,11.0,False,False,False,False
+A0281,morgan.kim@northstarconsultinginc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,2,13.0,False,False,False,False
+A0281,quinn.shah@northstarconsultinginc.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0282,morgan.bennett@vertexroboticsinc.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0282,drew.reyes@vertexroboticsinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0283,morgan.patel@willowfoodsinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0283,avery.murphy@willowfoodsinc.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0284,alex.carter@crescentsoftwarecorp.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0284,alex.garcia@crescentsoftwarecorp.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0285,jordan.brooks@beaconpharmainc.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,17.0,False,False,False,False
+A0285,jamie.ford@beaconpharmainc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,11.0,False,False,False,False
+A0285,reese.bennett@beaconpharmainc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,1,16.0,False,False,False,False
+A0286,reese.carter@willowsystems.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0286,jamie.patel@willowsystems.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,3,11.0,True,True,False,False
+A0286,alex.shah@willowsystems.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0287,riley.garcia@silverlineconsultinggroup.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0287,morgan.brooks@silverlineconsultinggroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0287,taylor.patel@silverlineconsultinggroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0288,casey.bennett@orionlabs.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0288,riley.shah@orionlabs.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0289,casey.brooks@maplehealthinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,False,False,False,False
+A0289,alex.carter@maplehealthinc.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0289,morgan.murphy@maplehealthinc.example.com,HR / People Ops Head,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0290,casey.ford@prairieengineeringco.example.com,CFO / VP Finance,B: question subject,Email only,4,0,,False,False,False,False
+A0290,taylor.patel@prairieengineeringco.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0291,casey.carter@keystonepartners.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,9.0,True,False,False,False
+A0291,reese.lopez@keystonepartners.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn + Call,4,3,12.0,False,True,True,False
+A0292,riley.ford@crescentlogistics.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0292,taylor.lopez@crescentlogistics.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0293,avery.reyes@summitroboticsinc.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0293,alex.lopez@summitroboticsinc.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0294,taylor.kim@cedarmedia.example.com,HR / People Ops Head,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0294,casey.kim@cedarmedia.example.com,Controller / Finance Manager,B: question subject,Email only,4,0,,False,False,False,False
+A0295,jordan.brooks@orionretailcorp.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0295,quinn.brooks@orionretailcorp.example.com,CFO / VP Finance,A: cost-savings subject,Email + LinkedIn,4,0,,False,True,True,True
+A0295,alex.brooks@orionretailcorp.example.com,Travel Manager / Office Admin,B: question subject,Email only,4,0,,False,False,False,False
+A0296,jamie.ford@crescentfoods.example.com,CFO / VP Finance,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0296,casey.nguyen@crescentfoods.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn + Call,4,2,14.0,False,False,False,False
+A0297,alex.murphy@ironwoodengineering.example.com,HR / People Ops Head,A: cost-savings subject,Email + LinkedIn + Call,4,3,10.0,True,False,False,False
+A0297,parker.reyes@ironwoodengineering.example.com,Controller / Finance Manager,A: cost-savings subject,Email + LinkedIn,4,0,,False,False,False,False
+A0298,reese.shah@summitroboticsgroup.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0298,morgan.garcia@summitroboticsgroup.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0298,riley.patel@summitroboticsgroup.example.com,Travel Manager / Office Admin,B: question subject,Email + LinkedIn,4,0,,False,False,False,False
+A0299,morgan.brooks@beaconnetworksgroup.example.com,Travel Manager / Office Admin,A: cost-savings subject,Email + LinkedIn + Call,4,2,16.0,False,False,False,False
+A0299,drew.lopez@beaconnetworksgroup.example.com,Controller / Finance Manager,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0300,morgan.reyes@summitfoodscorp.example.com,CFO / VP Finance,A: cost-savings subject,Email only,4,0,,False,False,False,False
+A0300,drew.murphy@summitfoodscorp.example.com,Controller / Finance Manager,B: question subject,Email + LinkedIn + Call,4,3,16.0,False,True,True,False
